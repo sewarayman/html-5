@@ -1,0 +1,36 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html,body{
+    height: 100%;
+}
+.protfolio{
+     text-align: center;
+     background-color: lavender;
+     height: 100%;
+     padding-top: 15px;
+}
+.protfolio-items{
+    display: block;
+    width: 60%;
+   
+    margin: 50px auto;
+}
+.images{
+    background-color: white;
+    float: left;
+    width: calc( (100% - 20px ) / 3);
+    margin-right: 5px;
+    margin-bottom: 5px;
+    
+}
+img{
+    width: 100%;
+    display: block;
+    
+}
+.clearfix{
+    clear: both;
+}
